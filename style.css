@@ -1,0 +1,297 @@
+.body {
+background-color: rgb(44, 81, 155);
+margin: 0;
+margin-left: 10px;
+grid-template-columns: auto 4;
+background-image: url(images/d8680b1c1576ecc8.svg);
+display: grid;
+display:flex;
+justify-content: left;
+align-self:normal;
+grid-template-rows:auto auto auto;
+grid-template-columns:auto auto auto;
+}
+
+p {
+color: white;
+font-size: x-large;
+font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+font-weight:500;
+margin: 30px;
+margin-bottom: 5px;
+display: flex;
+justify-content:space-around;
+margin: 0.5%;
+}
+
+.email {
+    font-size: x-small;
+    font-weight:bold;
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    margin: 10px;
+    display: flex;
+    justify-content:left;
+    margin-top: 28px;
+    margin-left: 30px;
+}
+
+
+.link {
+    font-size: small;
+    font-weight: 500;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 6px;
+    display: flex;
+    color:rgb(135, 135, 255);
+    justify-content: left;
+    padding-left: 20px;
+}
+
+
+#email{
+    background-color: rgb(41, 40, 40);
+    margin-top: 1px;
+    color: white;
+    margin-left: 30px;
+    border-radius: 8px;
+    height: 35px;
+    margin-right: 100px;
+    width: 400px;
+}
+
+
+#password{
+    background-color: rgb(41, 40, 40);
+    margin-top: 1px;
+    color:white;
+    margin-left: 30px;
+    border-radius: 8px;
+    margin-right: 100px;
+    height: 35px;
+    width: 400px;
+}
+
+
+.grid {
+display: grid;
+height: 100vh;
+padding: 100px;
+box-sizing: border-box;
+display: flex;
+justify-content:left;
+padding-left: 30px;
+}
+
+
+.space {
+display: flex;
+align-items: center;
+justify-content: center;
+}
+
+
+.take-intv,
+.pic-text {
+background: hsl(240, 2%, 21%);
+background-size: 20px;
+display: flex;
+flex-direction: column;
+align-items: self-start;
+justify-content: center;
+}
+
+
+.box_pic {
+    display: flex;
+    align-items: flex-end;
+}
+
+
+.take-intv {
+grid-row: 2;
+grid-column: 2;
+border-radius: 10px 0 0 10px;
+width: 80%;
+height: 95%;
+padding-top: 43px;
+padding-bottom: 0px;
+}
+
+
+.pic-text {
+grid-row: 2;
+grid-column: 3;
+border-radius: 0 10px 10px 0;
+width: 100%;
+height:95%;
+display: flex;
+padding-bottom: 43px;
+justify-content:center;
+column-gap: 1px;
+align-items: center;
+}
+
+
+.qr {
+display: flex;
+margin-top:5px;
+justify-content: left;
+margin-right: 20px;
+padding: 20px;
+}
+
+
+.seeu {
+    color: #cacaca;
+    font-size: medium;
+    display: inline;
+    padding-top: 6px;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    justify-content: left;
+    width: 1%;
+    margin: 1%;
+}
+
+
+.instantly {
+    color: #cacaca;
+    font-size: medium;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    display:flex;
+    justify-content:center;
+}
+
+
+.excited {
+     color: #ececec;
+    font-size: medium;
+    display: inline;
+    padding-top: 6px;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    justify-content: center;
+    width: 100%;
+    align-items:self-end;
+
+}
+
+
+.mobile {
+    color:rgb(229, 229, 229);
+    font-size: medium;
+    font-weight: 600;
+    justify-content:left;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    display:inline;
+    justify-content:space-between;
+}
+
+
+.login {
+    color: rgb(202, 202, 202);
+    font-size: medium;
+    width: 100%;
+    margin: 0.5%;
+    display: flex;
+    margin-top:5px;
+    justify-content: left;
+    padding: 20px;
+}
+
+
+.logo {
+    display: flex;
+    justify-content:left;
+    padding-top: 30px;
+    margin-left: 40px;
+}
+
+
+.button {
+    display: flex;
+    margin-left: 20px;
+    margin-top: 16px;
+    color: rgb(255, 255, 255);
+    background-color: rgb(88, 88, 255);
+    border-radius: 9px;
+    font-weight: 500;
+    justify-content: center;
+    align-items: center;
+    width: 420px;
+    height: 45px;
+}
+
+
+text {
+    display: flex;
+    justify-content: center;
+    font-size: small;
+}
+
+
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    width: 100%;
+}
+
+
+.account {
+    display: flex;
+    justify-content:left;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 400;
+    font-size: small;
+    margin-left: 21px;
+    margin-top: 0px;
+    color:rgb(157, 154, 154);
+    padding-bottom: 40px;
+    padding-top: 10px;
+}
+
+
+.register {
+    margin-left: 6px; 
+    font-weight: 500;
+    color:rgb(135, 135, 255);
+}
+
+
+.code {
+    display: flex;
+    justify-items:left;
+    align-self:center;
+    font-size: x-large;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 600;
+    padding-top: 10px;
+    padding-bottom: 9px;
+    margin: 0px;
+    text-align:center;
+}
+
+
+.wdiv {
+    width: 70%;
+    text-align: center;
+}
+
+
+
+.passkey {
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 500;
+    color:rgb(135, 135, 255);
+    margin-top: 10px;
+}
+
+
+@media screen and (max-width: 600px) {
+    img {
+        display: flex;
+    text-align: center;
+    width: 50%;
+    
+    }
+}
