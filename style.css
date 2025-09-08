@@ -60,7 +60,7 @@ margin: 0.5%;
 }
 
 
-#password{
+.password{
     background-color: rgb(41, 40, 40);
     margin-top: 1px;
     color:white;
@@ -221,7 +221,7 @@ padding: 20px;
 }
 
 
-text {
+.text {
     display: flex;
     justify-content: center;
     font-size: small;
